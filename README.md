@@ -32,7 +32,6 @@ The main purpose of this application is to help users manage their income, expen
 
 - Windows — Tested
 - Android — Tested
-- iOS — Not tested yet
 
 ## What I Learned
 
@@ -53,5 +52,3 @@ I used AI-assisted guidance while learning and developing this project.
 ## Note
 
 This is an educational project developed for learning purposes. All user data is stored locally on the device. The application does not connect to bank accounts, and local financial records are not currently encrypted.
-
-**Version: 1.0**
