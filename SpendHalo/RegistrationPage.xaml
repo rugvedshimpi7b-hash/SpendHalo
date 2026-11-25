@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SpendHalo.RegistrationPage"
+             Title="Create Account">
+
+    <ScrollView BackgroundColor="#F5F7FB">
+
+        <VerticalStackLayout
+        Padding="25,50,25,25"
+        Spacing="15">
+            
+            <!--App Name-->
+            <Label
+            Text="SpendHalo"
+            FontSize="32"
+            FontAttributes="Bold"
+            TextColor="#2563EB"
+            HorizontalTextAlignment="Center" />
+            
+            <!--Create Account Message-->
+            <Label
+            Text="Create Your Account"
+            FontSize="24"
+            FontAttributes="Bold"
+            TextColor="#172033"
+            HorizontalTextAlignment="Center" />
+             
+            <!--Full Name-->
+            <Entry
+            x:Name="FullNameEntry"
+            Placeholder="Enter Full Name"
+            TextColor="Black"
+            BackgroundColor="White" />
+            
+            <!--Username-->
+            <Entry
+            x:Name="UsernameEntry"
+            Placeholder="Choose Username"
+            TextColor="Black"
+            BackgroundColor="White" />
+            
+            <!--Password-->
+            <Entry
+            x:Name="PasswordEntry"
+            Placeholder="Create Password"
+            IsPassword="True"
+            TextColor="Black"
+            BackgroundColor="White" />
+            
+            <!--Confirm Password-->
+            <Entry
+            x:Name="ConfirmPasswordEntry"
+            Placeholder="Confirm Password"
+            IsPassword="True"
+            TextColor="Black"
+            BackgroundColor="White" />
+            
+            <!--Preferred Currency-->
+            <Label
+            Text="Preferred Currency"
+            TextColor="#172033" />
+            
+            <!--Currency Picker-->
+            <Picker
+            x:Name="CurrencyPicker"
+            Title="Select Currency"
+            TextColor="#172033"
+            BackgroundColor="White">
+
+                <Picker.Items>
+                    <x:String>INR</x:String>
+                    <x:String>USD</x:String>
+                    <x:String>EUR</x:String>
+                    <x:String>GBP</x:String>
+                    <x:String>AED</x:String>
+                </Picker.Items>
+
+            </Picker>
+
+            <Button
+            Text="Register"
+            BackgroundColor="#2563EB"
+            TextColor="White"
+            CornerRadius="12" 
+            Clicked="OnRegisterClicked"/>
+
+            <Button
+            Text="Already have an account? Login"
+            BackgroundColor="Transparent"
+            TextColor="#2563EB"
+            Clicked="OnLoginClicked"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

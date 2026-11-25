@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SpendHalo.DashboardPage"
+    Title="Dashboard"
+    BackgroundColor="#F5F7FB">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="20">
+
+            <Label
+                Text="SpendHalo"
+                FontSize="32"
+                FontAttributes="Bold"
+                TextColor="#2563EB"
+                HorizontalOptions="Center" />
+
+
+            <Button
+                Text="Logout"
+                BackgroundColor="#E2E8F0"
+                TextColor="#172033"
+                FontAttributes="Bold"
+                CornerRadius="10"
+                HorizontalOptions="End"
+                Clicked="OnLogoutClicked" />
+
+
+            <Label
+                x:Name="WelcomeLabel"
+                Text="Welcome!"
+                FontSize="16"
+                TextColor="#64748B"
+                HorizontalOptions="Center" />
+
+            <!-- Current Balance -->
+            <Border
+                BackgroundColor="#1D4ED8"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 18"
+                Padding="22">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label
+                        Text="Current Balance"
+                        FontSize="17"
+                        TextColor="White" />
+
+                    <Label
+                        x:Name="BalanceLabel"
+                        Text="0.00"
+                        FontSize="36"
+                        FontAttributes="Bold"
+                        TextColor="White" />
+
+                    <Label
+                        x:Name="BalanceStatusLabel"
+                        Text="Your remaining money"
+                        FontSize="13"
+                        TextColor="White" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <!-- Income and Expense -->
+            <Grid
+                ColumnDefinitions="*,*"
+                ColumnSpacing="12">
+
+                <Border
+                    Grid.Column="0"
+                    BackgroundColor="#DCFCE7"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="15">
+
+                    <VerticalStackLayout Spacing="8">
+
+                        <Label
+                            Text="Total Income"
+                            TextColor="#166534" />
+
+                        <Label
+                            x:Name="IncomeLabel"
+                            Text="0.00"
+                            FontSize="20"
+                            FontAttributes="Bold"
+                            TextColor="#166534" />
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+                <Border
+                    Grid.Column="1"
+                    BackgroundColor="#FEE2E2"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="15">
+
+                    <VerticalStackLayout Spacing="8">
+
+                        <Label
+                            Text="Total Expenses"
+                            TextColor="#991B1B" />
+
+                        <Label
+                            x:Name="ExpenseLabel"
+                            Text="0.00"
+                            FontSize="20"
+                            FontAttributes="Bold"
+                            TextColor="#991B1B" />
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+            </Grid>
+
+            <Label
+                Text="Manage Your Money"
+                FontSize="20"
+                FontAttributes="Bold"
+                TextColor="#172033" />
+
+            <!-- Add Income and Expense Buttons -->
+            <Grid
+                ColumnDefinitions="*,*"
+                ColumnSpacing="12">
+
+                <Button
+                    Grid.Column="0"
+                    Text="+ Add Income"
+                    BackgroundColor="#16A34A"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="55"
+                    Clicked="OnAddIncomeClicked" />
+
+                <Button
+                    Grid.Column="1"
+                    Text="- Add Expense"
+                    BackgroundColor="#DC2626"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="55"
+                    Clicked="OnAddExpenseClicked" />
+
+            </Grid>
+
+            <!-- Transaction History -->
+            <Label
+                Text="Transaction History"
+                FontSize="22"
+                FontAttributes="Bold"
+                TextColor="#172033" />
+
+            <VerticalStackLayout
+                x:Name="HistoryLayout"
+                Spacing="12" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

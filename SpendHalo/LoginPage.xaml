@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SpendHalo.LoginPage"
+             Title="Login">
+
+    <ScrollView BackgroundColor="#F5F7FB">
+
+        <VerticalStackLayout
+        Padding="30,60,30,30"
+        Spacing="18">
+
+            <!-- App Name -->
+            <Label
+            Text="SpendHalo"
+            FontSize="34"
+            FontAttributes="Bold"
+            TextColor="#2563EB"
+            HorizontalTextAlignment="Center" />
+            
+            <!-- Welcome Message -->
+            <Label
+            Text="Welcome Back!"
+            FontSize="24"
+            FontAttributes="Bold"
+            TextColor="#172033"
+            HorizontalTextAlignment="Center" />
+
+            <Label
+            Text="Login to manage your money"
+            FontSize="14"
+            TextColor="Gray"
+            HorizontalTextAlignment="Center" />
+
+            <!-- Username -->
+            <Label
+            Text="Username"
+            TextColor="#172033" />
+
+            <Entry
+            x:Name="UsernameEntry"
+            Placeholder="Enter your username"
+            TextColor="Black"
+            BackgroundColor="White" />
+
+            <!-- Password -->
+            <Label
+            Text="Password"
+            TextColor="#172033" />
+
+            <Entry
+            x:Name="PasswordEntry"
+            Placeholder="Enter your password"
+            IsPassword="True"
+            TextColor="Black"
+            BackgroundColor="White" />
+
+            <!-- Login Button -->
+            <Button
+            Text="Login"
+            Clicked="OnLoginClicked"
+            BackgroundColor="#2563EB"
+            TextColor="White"
+            CornerRadius="12"
+            HeightRequest="50" />
+
+            <!-- Registration Button -->
+            <Button
+            Text="Create New Account"
+            Clicked="OnRegisterClicked"
+            BackgroundColor="Transparent"
+            TextColor="#2563EB" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentPage> 

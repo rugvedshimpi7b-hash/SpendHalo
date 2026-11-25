@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SpendHalo.AddTransactionPage"
+    Title="Add Transaction"
+    BackgroundColor="#F5F7FB">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="16">
+
+            <!-- Income or Expense heading -->
+            <Label
+                x:Name="TransactionTypeLabel"
+                Text="Add Transaction"
+                FontSize="28"
+                FontAttributes="Bold"
+                TextColor="#2563EB" />
+
+            <!-- Amount -->
+            <Label
+                Text="Amount"
+                TextColor="#172033" />
+
+            <Entry
+                x:Name="AmountEntry"
+                Placeholder="Enter Amount"
+                Keyboard="Numeric" />
+
+            <!-- Category -->
+            <Label
+                Text="Category"
+                TextColor="#172033" />
+
+            <Picker
+                x:Name="CategoryPicker"
+                Title="Select Category" />
+
+            <!-- Description -->
+            <Label
+                Text="Description"
+                TextColor="#172033" />
+
+            <Entry
+                x:Name="DescriptionEntry"
+                Placeholder="Enter Description" />
+
+            <!-- Date -->
+            <Label
+                Text="Date"
+                TextColor="#172033" />
+
+            <DatePicker
+                x:Name="TransactionDatePicker" />
+
+            <!-- Save -->
+            <Button
+                x:Name="SaveButton"
+                Text="Save Transaction"
+                BackgroundColor="#2563EB"
+                TextColor="White"
+                Clicked="OnSaveClicked" />
+            
+            
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
